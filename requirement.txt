@@ -1,0 +1,16 @@
+# Core AI and UI
+streamlit>=1.32.0
+tensorflow>=2.16.1
+keras>=3.0.0
+numpy>=1.26.0
+
+# Image Processing (Headless version for Cloud Servers)
+opencv-python-headless>=4.9.0.80
+pillow>=10.2.0
+mediapipe>=0.10.11
+
+# Data and Utils
+pandas>=2.2.0
+matplotlib>=3.8.0
+scikit-learn>=1.4.0
+python-dotenv>=1.0.1
